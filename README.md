@@ -3,11 +3,11 @@
 <figure>
 
 
-# Hii, I'm Nicolas Maciel!
-  
-### Welcome to my profile
-- 🐣 Currently studying to become a dev!
-- 🤔 Looking for project ideas
+# Hi, I’m Nicolas Maciel.
+
+I’m a Python backend developer focused on REST APIs, PostgreSQL, and third-party integrations. I’ve built cashback integrations and worked on vector search for document retrieval.
+
+**Featured project:** [Rit-App](https://github.com/nickkjj/Rit-App), a technical challenge built with Django REST Framework and PostgreSQL.
   
   
 <div style="display: inline_block"><br>
